@@ -1,0 +1,20 @@
+category,role,skills,difficulty,question
+Technical,General,"communication, teamwork",Beginner,What is the difference between a variable and a constant?
+Technical,Software Intern,"Python, programming",Beginner,"What are lists and dictionaries in Python, and when might you use each?"
+Technical,Data Analyst Intern,"Excel, SQL, data analysis",Intermediate,How would you identify and handle missing values in a dataset?
+Technical,Machine Learning Intern,"Python, pandas, machine learning",Intermediate,Why do we split a dataset into training and testing sets?
+Technical,Machine Learning Intern,"machine learning, classification",Beginner,What is the difference between supervised and unsupervised learning?
+Technical,Web Developer Intern,"HTML, CSS, JavaScript",Beginner,"What is the purpose of HTML, CSS, and JavaScript in a web page?"
+Technical,Software Intern,"debugging, programming",Intermediate,Describe a simple approach you use to find and fix a bug.
+Behavioral,General,"teamwork, communication",Beginner,Tell me about a time you worked with others to complete a task.
+Behavioral,General,"time management, organization",Beginner,How do you prioritize tasks when you have more than one deadline?
+Behavioral,General,"problem solving, adaptability",Intermediate,Describe a challenge you faced while learning something new and how you approached it.
+Behavioral,General,"feedback, learning",Beginner,How do you respond to feedback on your work?
+Behavioral,General,"initiative, responsibility",Intermediate,Tell me about a time you took initiative in a class or project.
+Role-specific,Machine Learning Intern,"Python, pandas, machine learning",Intermediate,"Which Python libraries have you used for data analysis or machine learning, and for what purpose?"
+Role-specific,Data Analyst Intern,"SQL, data visualization",Beginner,How would you explain a chart or analysis result to someone without a technical background?
+Role-specific,Web Developer Intern,"web development, user interface",Intermediate,How would you check whether a website layout works on different screen sizes?
+Role-specific,Software Intern,"git, teamwork",Beginner,"What is version control, and why is Git useful when working in a team?"
+Behavioral,General,"communication, confidence",Beginner,How would you ask for clarification if instructions for a task were unclear?
+Technical,Software Intern,"testing, software quality",Intermediate,What is the purpose of testing software before releasing it?
+Role-specific,General,"learning, internship",Beginner,"What skill would you most like to improve during this internship, and how would you practice it?"
